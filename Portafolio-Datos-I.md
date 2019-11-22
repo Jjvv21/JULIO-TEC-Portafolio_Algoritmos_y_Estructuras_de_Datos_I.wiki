@@ -503,8 +503,25 @@ Insertion Sort
 •	Al insertar en la lista ordenada, se van corriendo los elementos hasta encontrar la posición que le 
 corresponde al elemento por insertar.
 
-void insertionSort(int[])A { intin=0 intout=0 for(out=1; out < Alenght; out++) { int temp = A[out]; in=out, while(in 
-> 0 && A[in-1]>=temp) { A[in]=A[in-1]; --in; } A[in]=temp } }
+
+void insertionSort(int[])A { 
+
+intin=0 
+
+intout=0 
+
+  for(out=1; out < Alenght; out++) { 
+
+ int temp = A[out]; in=out, while(in > 0 && A[in-1]>=temp) {
+
+     A[in]=A[in-1]; --in; 
+
+   } A[in]=temp 
+
+  }
+
+ }
+
 Merge Sort ➝ Parte el array en dos. ➝ Llama recursivamente en cada mitad. ➝ Cuando la recursión llega a array de un elemento, se devuelve y empieza a unir un orden cada subarray.
 ________________________________________
 
